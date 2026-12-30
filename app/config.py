@@ -1,0 +1,22 @@
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+class Settings(BaseSettings):
+    aws_access_key_id: str = ""
+    aws_secret_access_key: str = ""
+    aws_session_token: str = ""
+    aws_region: str = "us-east-1"
+    bedrock_chat_model:str = "amazon.titan-lite-v1:0"
+    bedrock_embed_model:str = "amazon.titan-embed-text-v2:0"
+    pinecone_api_key: str = ""
+    pinecone_index: str = "e-commerce-index-db"
+    pinecone_cloud: str = "aws"
+    pinecone_region: str = "us-east-1"
+    database_url:str = ""
+    rius_api_key:str = ""
+    ruis_service_name:str = "myagent"
+    rius_capture_content:bool = False
+    enable_nemo:bool = True
+    model_config = SettingsConfigDict(env_file=".env", extra='ignore')
+
+
+settings = Settings()

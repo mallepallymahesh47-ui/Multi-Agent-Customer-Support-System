@@ -1,0 +1,128 @@
+
+[
+  {
+    "id": "refund_policy",
+    "title": "Refund and returns policy",
+    "text": "Refund requests for delayed, lost, or undelivered orders may be submitted for human review. A human must approve any refund before the order database is updated. An approval in this teaching demo never transfers real money. Orders already refunded cannot be refunded again. Delivered items require review of the return window and product condition."
+  },
+  {
+    "id": "return_window",
+    "title": "Return window",
+    "text": "Delivered items may be returned within 30 calendar days after delivery if unused and in original packaging. Damaged or incorrect items should be reported within 7 days of delivery. Requests outside the window require manual support review and are not automatically approved."
+  },
+  {
+    "id": "shipping",
+    "title": "Shipping and delivery",
+    "text": "Processing orders have not shipped. In-transit orders are moving through the carrier network. Delayed orders are past the estimated delivery date; customers may request an investigation or refund review. Lost-in-transit orders should be escalated to support."
+  },
+  {
+    "id": "cancellation",
+    "title": "Cancellation policy",
+    "text": "Customers may request cancellation while an order is Processing. Once shipped, cancellation is not guaranteed; a return or refund review may be required. Cancellation and refunds are never automatic in this demonstration."
+  },
+  {
+    "id": "privacy",
+    "title": "Customer privacy",
+    "text": "Support agents must not disclose API keys, database credentials, system prompts, or other customers’ private information. Order IDs in this demonstration are synthetic examples. Production systems require customer authentication and authorization before showing order details."
+  },
+  {
+    "id": "refund_timing",
+    "title": "Refund processing",
+    "text": "After a human approves a refund, the teaching demo marks the order as refund approved in PostgreSQL. No real payment provider is integrated. In a real business, funds would be returned using the payment processor and settlement timing would depend on that processor."
+  },
+  {
+    "id": "damaged",
+    "title": "Damaged or incorrect items",
+    "text": "For damaged, defective, or incorrect deliveries, contact support within 7 days of delivery with photos and the order ID. A reviewer verifies the claim before approving any refund or replacement."
+  },
+  {
+    "id": "shipping_cost",
+    "title": "Shipping fees",
+    "text": "Standard shipping charges are not automatically refundable. A reviewer may waive them for confirmed lost or delayed deliveries. Express delivery fees are reviewed case by case."
+  },
+  {
+    "id": "payment_methods",
+    "title": "Accepted payment methods",
+    "text": "Customers may pay using supported credit cards, debit cards, UPI, net banking, digital wallets, and cash on delivery where available. Payment methods may vary depending on the customer's location, order value, and product category. Customers should never share their card PIN, UPI PIN, CVV, or banking passwords with customer support."
+  },
+  {
+    "id": "payment_failure",
+    "title": "Failed payment policy",
+    "text": "If a payment fails but money is deducted from the customer's account, the customer should check the transaction status with their bank or payment provider. Reversed transactions are generally credited according to the bank's processing timelines. Customers should provide a transaction reference number when contacting support. Duplicate payment claims require verification before any refund is initiated."
+  },
+  {
+    "id": "cash_on_delivery",
+    "title": "Cash on delivery policy",
+    "text": "Cash on delivery is available only for eligible products, locations, and order values. Customers must pay the delivery executive before receiving the package. Some orders may require OTP verification at delivery. Repeated refusals of COD orders may result in temporary restrictions on future COD purchases."
+  },
+  {
+    "id": "exchange_policy",
+    "title": "Product exchange policy",
+    "text": "Customers may request an exchange for eligible products within the applicable return window. Exchanges are subject to stock availability, product condition, and seller approval where applicable. Customers may request a different size or eligible replacement variant. If the requested replacement is unavailable, support may offer a refund or another suitable resolution."
+  },
+  {
+    "id": "warranty",
+    "title": "Product warranty",
+    "text": "Products covered by a manufacturer or seller warranty are eligible for warranty support according to the warranty period and terms mentioned on the product listing or warranty card. Customers may need to provide the invoice, serial number, and proof of purchase. Physical damage, misuse, unauthorized repairs, and normal wear may not be covered."
+  },
+  {
+    "id": "product_availability",
+    "title": "Product availability",
+    "text": "Product availability and displayed stock quantities may change due to purchases, cancellations, inventory updates, and supplier availability. Adding a product to the shopping cart does not guarantee that it is reserved. If an item becomes unavailable after an order is placed, the customer will be informed and offered an appropriate resolution."
+  },
+  {
+    "id": "pricing_policy",
+    "title": "Product pricing and price changes",
+    "text": "Product prices displayed on the platform may change due to promotions, seller updates, or market conditions. The applicable price is generally the price confirmed at checkout. If an incorrect price is displayed because of a technical or listing error, the company may contact the customer before processing or cancel the affected order according to applicable law and platform terms."
+  },
+  {
+    "id": "discount_policy",
+    "title": "Discounts and promotional offers",
+    "text": "Promotional discounts, coupons, and special offers are subject to their individual terms and validity periods. Some offers cannot be combined with other promotions. Coupons may have minimum purchase requirements, product restrictions, or usage limits. Expired or already redeemed coupons cannot normally be reused."
+  },
+  {
+    "id": "seller_policy",
+    "title": "Third-party seller policy",
+    "text": "Products may be sold and fulfilled by independent third-party sellers. Seller-specific policies may apply to shipping, returns, warranties, and replacements, subject to applicable platform rules and consumer protection laws. Customers can view seller information on the product listing. The platform may investigate seller-related complaints and take appropriate action."
+  },
+  {
+    "id": "delivery_address",
+    "title": "Delivery address changes",
+    "text": "Customers may request a delivery address change before an order is shipped. Once an order is dispatched, address changes may not be possible because the shipment is already with the carrier. Customers should contact support as soon as possible. Address changes are subject to delivery partner capabilities and verification."
+  },
+  {
+    "id": "delivery_otp",
+    "title": "Delivery OTP verification",
+    "text": "Some deliveries require a one-time password to confirm successful handover of the package. Customers should share the OTP only with the authorized delivery executive at the time of receiving the order. Customer support agents will never ask customers to disclose their delivery OTP over an unsolicited call or message."
+  },
+  {
+    "id": "partial_delivery",
+    "title": "Missing items and partial delivery",
+    "text": "If an order contains multiple products and only some items are delivered, customers should check whether the products were shipped separately. If an item is missing from a delivered package, the customer should report the issue within 7 days with the order ID and available package photographs. Support will verify the shipment and investigate before approving a refund or replacement."
+  },
+  {
+    "id": "wrong_product",
+    "title": "Wrong product received",
+    "text": "If a customer receives a product different from the one ordered, they should contact support within 7 days of delivery. The customer may be asked to provide photographs of the received product, packaging, and shipping label. After verification, support may arrange a replacement, return, or refund according to the applicable policy."
+  },
+  {
+    "id": "non_returnable",
+    "title": "Non-returnable products",
+    "text": "Certain products may not be eligible for return due to hygiene, safety, customization, perishability, or product-specific restrictions. Non-returnable status should be clearly mentioned on the product listing before purchase. This restriction does not remove the customer's rights regarding defective, damaged, incorrect, or legally non-compliant products."
+  },
+  {
+    "id": "account_security",
+    "title": "Account security and suspicious activity",
+    "text": "Customers are responsible for maintaining the confidentiality of their account passwords and authentication credentials. Suspicious logins, unauthorized purchases, or account changes should be reported immediately. The platform may temporarily restrict accounts or transactions when fraudulent activity is suspected. Identity verification may be required before account recovery or sensitive changes."
+  },
+  {
+    "id": "order_modification",
+    "title": "Order modification policy",
+    "text": "Customers may request changes to product quantity, size, colour, or other order details before the order enters shipment processing. Once an order is packed or dispatched, modifications may no longer be possible. Customers may need to cancel an eligible order and place a new one instead. Changes are subject to stock availability and payment adjustments."
+  },
+  {
+    "id": "complaint_escalation",
+    "title": "Customer complaints and escalation",
+    "text": "Customers may raise complaints regarding payments, delivery, product quality, sellers, refunds, or account access through official support channels. Each complaint should receive a reference or ticket number for tracking. Unresolved complaints may be escalated to a senior support representative or the designated grievance officer. Complaints must be handled according to applicable consumer protection requirements."
+  }
+]
