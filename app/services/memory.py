@@ -29,7 +29,7 @@ def ensure_index():
 def index():
     return ensure_index()
 
-#Embedding Operation
+#Embedding Operation 
 def embeddings(text):
     body = json.dumps({'inputText': text, 'dimensions':1024, 'normalize':True})
     embed_model = bedrock_client().invoke_model(modelId=settings.bedrock_embed_model, body = body, contentType='application/json', accept='application/json')
@@ -38,20 +38,20 @@ def embeddings(text):
         raise RuntimeError("Embedding domension mismatch")
     return vector
 
-# Storing the data over pinecone
+# Embedding each policys title and body, then storing in Pinecone under the company policy
 def seed_policies(docs):
     idx = index()
     for doc in docs:
         content = f"{doc['title']}\n{doc['body']}"
         idx.upsert(vectors=[{'id':str(doc['id']), 'values':embeddings(content), 'metadata':{'text':content, 'title':doc['title']}}], namespace='company-policy')
-        return {'indexed': len(docs), 'namespace':'company-policy'} 
+    return {'indexed': len(docs), 'namespace':'company-policy'} 
 
 def search_policies(question, top_k=4):
     result = index().query(vector=embeddings(question), top_k=top_k, include_metadata=True, namespace='company-policy')
     return [m.metadata['text'] for m in result.matches if m.metadata and m.metadata.get('text')]
 
-
-def uppsert_fact(thread_id, key, value):
+# storing customer info in customer-memory namespace
+def upsert_cust_info(thread_id, key, value):
     text = f"{key} : {value}"
     vector_id = hashlib.sha256(f"{thread_id}:{key}".encode()).hexdigest()
     index().upsert(vectors=[{'id':vector_id, 'values':embeddings(text),
